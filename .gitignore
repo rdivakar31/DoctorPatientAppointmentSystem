@@ -1,0 +1,38 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+.idea/
+# Firebase configuration
+google-services.json
+
+# Build directories
+**/build/
+.kotlin/
+
+# Signing credentials
+*.jks
+*.keystore
+keystore.properties
+key.properties
+
+# Local secrets
+.env
+.env.*
+secrets.properties
+
+# Generated application packages
+*.apk
+*.aab
